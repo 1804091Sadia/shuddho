@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>শুদ্ধ · বাংলা লেখা যাচাই</title>
+    <meta name="description" content="Shuddho (শুদ্ধ) checks Bangla writing for sadhu–cholito mixing (গুরুচণ্ডালী), Bangla Academy standard spelling and punctuation, converts sadhu to cholito, suggests plain words and writes taka amounts in words. Free and private." />
+    <meta name="theme-color" content="#F4F7F5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0B1310" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="শুদ্ধ" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="শুদ্ধ (Shuddho) — বাংলা লেখা যাচাই" />
+    <meta property="og:description" content="বানান, সাধু-চলিত মিশ্রণ, যতিচিহ্ন আর কঠিন শব্দ — এক ক্লিকে যাচাই। সাধু থেকে চলিত, টাকা কথায়। ফ্রি ও প্রাইভেট।" />
+    <meta property="og:image" content="https://shuddho-bd.vercel.app/icons/og.png" />
+    <meta property="og:url" content="https://shuddho-bd.vercel.app/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        var th = JSON.parse(localStorage.getItem('shuddho.theme') || 'null');
+        if (th === 'light' || th === 'dark') document.documentElement.dataset.theme = th;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>শুদ্ধ চালাতে জাভাস্ক্রিপ্ট প্রয়োজন। / Shuddho needs JavaScript.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

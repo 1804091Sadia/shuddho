@@ -1,0 +1,36 @@
+{
+  "name": "shuddho",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shuddho (শুদ্ধ) — a free Bangla writing checker. Finds sadhu–cholito mixing (guruchandali), converts sadhu to cholito, fixes Bangla Academy standard spelling and punctuation, suggests plain words, scores readability and writes amounts in words. Runs privately in your browser.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.ts",
+    "cap:sync": "vite build --mode app && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/clipboard": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/share": "^9.0.3",
+    "@fontsource/hind-siliguri": "^6.0.0",
+    "fflate": "^0.8.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "typescript": "~5.9",
+    "vite": "^8.4.6"
+  }
+}

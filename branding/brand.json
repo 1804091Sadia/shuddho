@@ -1,0 +1,133 @@
+{
+  "dir": "F:/Project/Shuddho",
+  "slug": "shuddho",
+  "site": "https://shuddho-bd.vercel.app",
+  "name_en": "Shuddho",
+  "name_bn": "শুদ্ধ",
+  "package": "com.sadianova.shuddho",
+  "description": "Shuddho (শুদ্ধ) — a free Bangla writing checker. Finds sadhu–cholito mixing (guruchandali), converts sadhu to cholito, fixes Bangla Academy standard spelling and punctuation, suggests plain words, scores readability and writes amounts in words. Runs privately in your browser.",
+  "functions": [],
+  "deps": {
+    "fflate": "^0.8.2"
+  },
+  "bg_light": "#F4F7F5",
+  "bg_dark": "#0B1310",
+  "brand": "#0B6E4F",
+  "brand_dark": "#08553D",
+  "brand_light": "#2A9D74",
+  "gradient": [
+    "#1F9A6C",
+    "#06513A"
+  ],
+  "theme_color": "#0B6E4F",
+  "light": {
+    "bg": "#F4F7F5",
+    "surface": "#FFFFFF",
+    "surface-2": "#EAF1ED",
+    "border": "#D6E2DB",
+    "text": "#10201A",
+    "muted": "#51625A",
+    "faint": "#85958D",
+    "brand": "#0B6E4F",
+    "brand-strong": "#08553D",
+    "brand-soft": "#DDF0E7",
+    "on-brand": "#FFFFFF",
+    "ok": "#13804F",
+    "ok-soft": "#E1F3E9",
+    "ok-border": "#B3DCC5",
+    "warn": "#A85B00",
+    "warn-soft": "#FFF1DD",
+    "warn-border": "#F0D2A6",
+    "danger": "#C42B3A",
+    "danger-soft": "#FCEBED",
+    "danger-border": "#F2C1C6",
+    "accent": "#C47A00",
+    "accent-soft": "#FFF4DA",
+    "mark": "rgba(196, 122, 0, 0.2)",
+    "mark-danger": "rgba(196, 43, 58, 0.14)",
+    "mark-warn": "rgba(168, 91, 0, 0.16)",
+    "code-bg": "#EFF4F1"
+  },
+  "dark": {
+    "bg": "#0B1310",
+    "surface": "#111C18",
+    "surface-2": "#17251F",
+    "border": "#243630",
+    "text": "#E2ECE7",
+    "muted": "#9DB0A7",
+    "faint": "#6B7D75",
+    "brand": "#4FCB98",
+    "brand-strong": "#7FDDB5",
+    "brand-soft": "#12352A",
+    "on-brand": "#052118",
+    "ok": "#43CC8B",
+    "ok-soft": "#0F2A1E",
+    "ok-border": "#1F4A39",
+    "warn": "#FFB05C",
+    "warn-soft": "#2B1E0E",
+    "warn-border": "#5A3D17",
+    "danger": "#FF6B78",
+    "danger-soft": "#2E1519",
+    "danger-border": "#5B252A",
+    "accent": "#FFC54F",
+    "accent-soft": "#2A220F",
+    "mark": "rgba(255, 197, 79, 0.2)",
+    "mark-danger": "rgba(255, 107, 120, 0.22)",
+    "mark-warn": "rgba(255, 176, 92, 0.2)",
+    "code-bg": "#0E1814"
+  },
+  "logo": [
+    {
+      "d": "M14 4h36a10 10 0 0 1 10 10v36a10 10 0 0 1-10 10H14A10 10 0 0 1 4 50V14A10 10 0 0 1 14 4z",
+      "web": "gradient",
+      "icon": "none",
+      "splash": "#0B6E4F"
+    },
+    {
+      "d": "M12 17h40a3 3 0 0 1 0 6H12a3 3 0 0 1 0-6zM38 23h6v21a3 3 0 0 1-6 0zM16 23h8.5L41 39.5V48z",
+      "web": "#FFFFFF",
+      "icon": "#FFFFFF",
+      "splash": "#FFFFFF"
+    },
+    {
+      "d": "M19 37a9 9 0 1 1 0 18a9 9 0 1 1 0-18z",
+      "web": "#E5383B",
+      "icon": "#E5383B",
+      "splash": "#E5383B"
+    },
+    {
+      "d": "M14.8 46.2l2.1-2.1 2.3 2.3 4.6-4.6 2.1 2.1-6.7 6.7z",
+      "web": "#FFFFFF",
+      "icon": "#FFFFFF",
+      "splash": "#FFFFFF"
+    }
+  ],
+  "og": {
+    "title": "শুদ্ধ",
+    "subtitle": "Shuddho",
+    "lines": [
+      "বাংলা লেখার বানান ও রীতি যাচাই",
+      "সাধু → চলিত · গুরুচণ্ডালী · টাকা কথায়"
+    ],
+    "pills": [
+      "ফ্রি · প্রাইভেট",
+      "Bangla writing checker"
+    ]
+  },
+  "topics": [
+    "bangla",
+    "bengali",
+    "nlp",
+    "spell-checker",
+    "grammar-checker",
+    "sadhu-cholito",
+    "readability",
+    "plain-language",
+    "number-to-words",
+    "bangladesh",
+    "pwa",
+    "react",
+    "typescript"
+  ],
+  "homepage": "https://shuddho-bd.vercel.app"
+}
