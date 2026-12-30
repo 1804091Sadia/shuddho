@@ -2,7 +2,7 @@
 
 **A free Bangla writing checker that runs entirely in your browser.**
 
-Live: **https://shuddho-bd.vercel.app** · Installable as an app (PWA) · Works offline · Bangla / English interface
+Live: **https://shuddho-bd.vercel.app** · Android app: **[Shuddho.apk](https://github.com/1804091Sadia/shuddho/releases/latest/download/Shuddho.apk)** · Works offline · Bangla / English interface
 
 Most Bangla spell checkers only look at single words. Shuddho also checks the things that teachers, editors and office readers actually mark in red:
 
@@ -15,6 +15,14 @@ Most Bangla spell checkers only look at single words. Shuddho also checks the th
 | **Plain words** | Optional suggestions for simpler everyday words (`প্রদান` → `দেওয়া`, `অবগত` → `জানা`). |
 | **Readability** | A transparent score from sentence length, long words and passive phrases. It lists the long sentences so you can split them. |
 | **Amounts in words** | `১২,৫০,০০০` → *বারো লক্ষ পঞ্চাশ হাজার টাকা মাত্র* / *Twelve Lakh Fifty Thousand Taka Only*, in the lakh/crore system, formal or everyday style, ready for cheques, invoices and applications. |
+
+## Android app
+
+Download **[Shuddho.apk](https://github.com/1804091Sadia/shuddho/releases/latest/download/Shuddho.apk)** from the [latest release](https://github.com/1804091Sadia/shuddho/releases/latest), open it, and allow "install unknown apps" for your browser when asked. It needs Android 8 or newer and asks for no permissions.
+
+In any app (Messenger, Gmail, a notes app, a file manager), select some text or a `.txt`/`.docx` file, tap **Share**, then choose **শুদ্ধ-এ যাচাই করুন / Check in Shuddho**. The text opens straight in the checker.
+
+The website can also be installed from the browser menu ("Add to Home screen") on any phone, including iPhone.
 
 ## Privacy
 

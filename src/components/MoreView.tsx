@@ -8,6 +8,7 @@ import { Icon } from './Icon.tsx';
 import type { ThemePref } from '../App.tsx';
 
 const REPO = 'https://github.com/1804091Sadia/shuddho';
+const APK = `${REPO}/releases/latest/download/Shuddho.apk`;
 
 interface Props {
   t: T;
@@ -101,6 +102,15 @@ export function MoreView({ t, lang, setLang, theme, setTheme, simple, setSimple 
             </button>
           ) : (
             isIos() && <p className="small muted" style={{ marginTop: 8 }}>{t('iosHint')}</p>
+          )}
+          {!isIos() && (
+            <>
+              <a className="link-btn" href={APK} rel="noreferrer">
+                <Icon name="download" size={18} />
+                {t('androidApp')}
+              </a>
+              <p className="fine faint">{t('androidHint')}</p>
+            </>
           )}
         </div>
       )}

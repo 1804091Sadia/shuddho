@@ -24,3 +24,6 @@ keystore.properties
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Shuddho release signing key (back it up, never commit)
+keys/

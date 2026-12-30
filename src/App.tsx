@@ -3,7 +3,8 @@ import type { Lang } from './engine/index.ts';
 import { initialLang, makeT } from './i18n.ts';
 import type { UIKey } from './i18n.ts';
 import { load, save } from './lib/storage.ts';
-import { exitApp, onBackButton, setSystemBars } from './lib/native.ts';
+import { dataUrlToBlob, exitApp, listenForShares, onBackButton, setSystemBars } from './lib/native.ts';
+import { readTextFile } from './lib/importer.ts';
 import { Icon, Logo } from './components/Icon.tsx';
 import type { IconName } from './components/Icon.tsx';
 import { CheckView } from './components/CheckView.tsx';
@@ -96,6 +97,32 @@ export function App() {
     window.clearTimeout(toastTimer.current);
     toastTimer.current = window.setTimeout(() => setToast(null), 3200);
   }, []);
+
+  // Text or a .txt/.docx file shared from another Android app ("Check in Shuddho").
+  useEffect(
+    () =>
+      listenForShares((data) => {
+        void (async () => {
+          try {
+            let text = data.text ?? '';
+            if (data.kind !== 'text' && data.dataUrl) {
+              const docx = data.mime?.includes('wordprocessingml');
+              let name = data.name || (docx ? 'shared.docx' : 'shared.txt');
+              if (docx && !name.toLowerCase().endsWith('.docx')) name += '.docx';
+              const blob = await dataUrlToBlob(data.dataUrl);
+              text = await readTextFile(new File([blob], name, { type: data.mime }));
+            }
+            if (!text.trim()) return;
+            setCheckText(text.trim());
+            setTab('check');
+            window.scrollTo({ top: 0 });
+          } catch (e) {
+            showToast((e as Error).message === 'too-big' ? t('tooBig') : t('fileFail'));
+          }
+        })();
+      }),
+    [setCheckText, showToast, t],
+  );
 
   const goTab = (id: Tab) => {
     setTab(id);

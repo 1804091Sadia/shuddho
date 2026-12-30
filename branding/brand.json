@@ -80,8 +80,9 @@
     {
       "d": "M14 4h36a10 10 0 0 1 10 10v36a10 10 0 0 1-10 10H14A10 10 0 0 1 4 50V14A10 10 0 0 1 14 4z",
       "web": "gradient",
-      "icon": "none",
-      "splash": "#0B6E4F"
+      "icon": "#00000000",
+      "splash": "#0B6E4F",
+      "mono": false
     },
     {
       "d": "M12 17h40a3 3 0 0 1 0 6H12a3 3 0 0 1 0-6zM38 23h6v21a3 3 0 0 1-6 0zM16 23h8.5L41 39.5V48z",
@@ -99,7 +100,8 @@
       "d": "M14.8 46.2l2.1-2.1 2.3 2.3 4.6-4.6 2.1 2.1-6.7 6.7z",
       "web": "#FFFFFF",
       "icon": "#FFFFFF",
-      "splash": "#FFFFFF"
+      "splash": "#FFFFFF",
+      "mono": false
     }
   ],
   "og": {
@@ -129,5 +131,12 @@
     "react",
     "typescript"
   ],
-  "homepage": "https://shuddho-bd.vercel.app"
+  "homepage": "https://shuddho-bd.vercel.app",
+  "share_label_en": "Check in Shuddho",
+  "share_label_bn": "শুদ্ধ-এ যাচাই করুন",
+  "share_mimes": [
+    "text/plain",
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  ],
+  "permissions": []
 }
